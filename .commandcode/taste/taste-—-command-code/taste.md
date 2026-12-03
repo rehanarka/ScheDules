@@ -1,0 +1,13 @@
+# Taste — Command Code
+- Berkomunikasi dalam Bahasa Indonesia yang santai/informal; balasan sebaiknya juga Bahasa Indonesia. Confidence: 0.6
+- Mengutamakan UI yang mudah dipahami, mudah dibaca, dan user friendly: permukaan tenang (border tipis, bayangan halus, warna pastel), tipografi jelas, hierarki rapi — bukan gaya tebal/neo-brutalis yang ramai. Confidence: 0.6
+- Halaman/fitur baru harus mengikuti template & design language halaman yang sudah ada (app shell, kartu, tipografi, spacing yang sama) — bukan gaya baru sendiri per halaman. Confidence: 0.55
+- Form input sebaiknya mendukung penambahan banyak entri sekaligus (mis. tombol "+" / preset hari) dengan affordance yang jelas, bukan memaksa user mengulang form yang sama. Confidence: 0.55
+- Panel/tab di samping konten utama harus dibatasi tingginya agar sejajar dengan kartu utama dan tidak melebihi/menggeser layout — kerapian layout diprioritaskan. Confidence: 0.5
+- Lebih suka kontrol generik yang fleksibel (mis. textarea prompt custom ke AI dengan placeholder contoh konkret) daripada panel setting built-in yang sempit untuk hal yang bisa diubah user manual — fitur tambahan harus benar-benar "berguna", bukan sekadar melengkapi. Confidence: 0.55
+- Ingin optimisasi token benar-benar diterapkan pada fitur AI: prompt ringkas/padat, hanya mengirim data yang perlu (mis. hanya item yang berubah), dan tidak memanggil AI untuk kasus yang bisa diselesaikan secara lokal. Confidence: 0.6
+- Ingin UI memberi insight yang terasa manusiawi dan menyemangati (pesan motivasi, pengingat istirahat, fakta ringan tentang datanya), bukan sekadar menampilkan angka mentah. Confidence: 0.5
+- Mengharapkan analisis proaktif atas kemungkinan bug dan kondisi batas (mis. jadwal seminggu benar-benar penuh, input di luar topik, request ganda) beserta solusinya — bukan hanya jalur happy-path. Confidence: 0.55
+- Komitmen penting (mis. kerja) harus diperlakukan sebagai anchor tetap yang tidak boleh digeser otomatis oleh AI/logika planner; sediakan opsi opt-in eksplisit bila memang perlu bisa digeser saat bentrok. Confidence: 0.5
+- Ingin bug yang sudah dilaporkan diperbaiki dan diverifikasi lebih dulu (typecheck/build) sebelum deploy — jangan deploy selama masih ada error yang diketahui. Confidence: 0.5
+- Memakai Gemini (Google AI Studio) sebagai provider LLM, bukan langsung OpenAI — siapkan contoh env/konfigurasi untuk Gemini (endpoint OpenAI-compatible) lebih dulu. Confidence: 0.45
